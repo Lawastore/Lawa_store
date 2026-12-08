@@ -87,11 +87,12 @@
     // Open the WhatsApp tab immediately during the user's click gesture so mobile/desktop popup blockers do not block it after the async order save.
     const waTab=window.LAWA_WHATSAPP?window.open('about:blank','_blank'):null;
     try{
-      const f=new FormData(e.currentTarget);
+      const form=e.currentTarget;
+const f=new FormData(form);
       const {data,error}=await supabase.rpc('create_lawa_order',{p_customer_name:String(f.get('name')).trim(),p_phone:String(f.get('phone')).trim(),p_city:String(f.get('city')).trim(),p_address:String(f.get('address')).trim(),p_notes:String(f.get('notes')||'').trim(),p_items:state.cart.map(x=>({product_id:x.product_id,colour:x.colour,size:x.size,quantity:x.quantity}))});
       if(error)throw error;
       const msg=['NEW LAWA ORDER',`Order #${data.order_number}`,'',...state.cart.map(x=>`${x.name} | ${x.colour} | ${x.size} | Qty ${x.quantity} | ${money(x.price*x.quantity)}`),'',`TOTAL: ${money(data.subtotal)}`,'',`Name: ${f.get('name')}`,`Phone: ${f.get('phone')}`,`City: ${f.get('city')}`,`Address: ${f.get('address')}`,`Notes: ${f.get('notes')||'-'}`].join('\n');
-      state.cart=[];renderCart();e.currentTarget.reset();closeCheckout();
+      state.cart=[];renderCart();form.reset();closeCheckout();
       if(window.LAWA_WHATSAPP){const waUrl=`https://wa.me/${window.LAWA_WHATSAPP}?text=${encodeURIComponent(msg)}`;if(waTab){waTab.opener=null;waTab.location.href=waUrl;}else{window.location.href=waUrl;}}
       showToast(`Order #${data.order_number} saved successfully.`);
     }catch(err){if(waTab)waTab.close();console.error(err);showToast(err.message||'Could not place order. Please try again.');}
