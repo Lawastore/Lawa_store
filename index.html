@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="LAWA — Live as we are. No copies. Just originals.">
+  <title>LAWA — Live as we are</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="desktop-nav"><a class="active" href="#home">Home</a><a href="#shop">Shop</a><a href="#collections">Collections</a></nav>
+    <a class="brand" href="#home" aria-label="LAWA home"><img src="assets/lawa-wordmark.jpg" alt="LAWA"></a>
+    <div class="header-actions">
+      <a href="#shop" aria-label="Search products" class="header-icon">⌕</a>
+      <a href="#footer" aria-label="Account" class="header-icon">♙</a>
+      <button class="cart-button" id="open-cart" aria-label="Open shopping bag">♧<b id="cart-count">0</b></button>
+    </div>
+  </header>
+  <nav class="mobile-nav" hidden><a href="#home">HOME</a><a href="#shop">SHOP</a><a href="#collections">COLLECTIONS</a></nav>
+
+  <main id="home">
+    <section class="hero" aria-label="LAWA campaign">
+      <img class="hero-art" src="assets/lawa-hero.png" alt="LAWA campaign hero">
+      <a class="hero-hotspot" href="#shop" aria-label="Shop now"></a>
+    </section>
+
+    <section class="manifesto">
+      <p class="eyebrow">LAWA / MENSWEAR</p>
+      <h1>NO COPIES.<br><em>JUST ORIGINALS.</em></h1>
+      <p>LIVE AS WE ARE</p>
+    </section>
+
+    <section class="collection" id="collections">
+      <div class="section-heading">
+        <div><p class="eyebrow">DROP 001</p><h2>THE FIRST COLLECTION</h2></div>
+        <span>01 / 01</span>
+      </div>
+      <div class="collection-image"><img src="assets/first-drop-reference.jpg" alt="THE FIRST COLLECTION — all three LAWA Original Set colourways and original design details"></div>
+      <div class="collection-caption">
+        <div><p class="eyebrow">THE ORIGINAL SET</p><h3>ONE DESIGN.<br>THREE COLOURWAYS.</h3><p class="muted">The first LAWA release.</p></div>
+        <a class="outline-link" href="#shop">SHOP THE DROP <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="shop" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">LAWA / 001</p><h2>THE ORIGINAL SET</h2></div>
+        <span>FIRST DROP</span>
+      </div>
+      <div id="store-products" class="store-products">
+      <div class="product-panel">
+        <div class="product-gallery">
+          <img id="product-image" src="assets/original-set-black.png" alt="Model wearing the LAWA Original Set in black">
+        </div>
+        <div class="product-info">
+          <p class="eyebrow">FIRST DROP — 001</p>
+          <h3>THE ORIGINAL SET</h3>
+          <p class="price">EGP 1,800</p>
+          <p class="muted">Zip hoodie and wide-leg sweatpants. One original design in three colourways.</p>
+
+          <div class="option-block">
+            <p class="eyebrow">SELECT COLOUR</p>
+            <div class="swatches" role="group" aria-label="Available colours">
+              <button class="swatch active" data-colour="Black" aria-pressed="true"><i class="black"></i><span>BLACK</span></button>
+              <button class="swatch" data-colour="Metallic Grey" aria-pressed="false"><i class="grey"></i><span>METALLIC GREY</span></button>
+              <button class="swatch" data-colour="Chanel Light" aria-pressed="false"><i class="light"></i><span>CHANEL LIGHT</span></button>
+            </div>
+            <p class="selected-colour">SELECTED: <strong id="selected-colour">BLACK</strong></p>
+          </div>
+
+          <div class="option-block">
+            <p class="eyebrow">SELECT SIZE</p>
+            <div class="sizes" role="group" aria-label="Choose size">
+              <button class="size active" data-size="M" aria-pressed="true">M</button>
+              <button class="size" data-size="L" aria-pressed="false">L</button>
+              <button class="size" data-size="XL" aria-pressed="false">XL</button>
+              <button class="size" data-size="XXL" aria-pressed="false">XXL</button>
+            </div>
+          </div>
+
+          <div class="buy-row">
+            <div class="quantity">
+              <button id="qty-minus" aria-label="Decrease quantity">−</button>
+              <output id="quantity">1</output>
+              <button id="qty-plus" aria-label="Increase quantity">+</button>
+            </div>
+            <button class="add-to-cart" id="add-to-cart">ADD TO BAG — EGP 1,800</button>
+          </div>
+          <p class="fine-print">Price is for the complete set: zip hoodie + wide-leg sweatpants.</p>
+          
+        </div>
+      </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <img src="assets/lawa-symbol.jpg" alt="LAWA symbol">
+    <span>© <span id="year"></span> LAWA</span>
+    <span>LIVE AS WE ARE</span>
+    <a href="admin.html">STORE ADMIN</a><a href="#home">BACK TO TOP ↑</a>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">LAWA / BAG</p><h2>YOUR BAG</h2></div><button id="close-cart" aria-label="Close bag">×</button></div>
+    <div id="cart-items" class="cart-items"><p class="empty-cart">Your bag is empty.</p></div>
+    <div class="drawer-footer">
+      <div class="subtotal"><span>SUBTOTAL</span><strong id="subtotal">EGP 0</strong></div>
+      <button class="checkout-button" id="checkout-button" disabled>CONTINUE TO CHECKOUT</button>
+      <p class="fine-print">Delivery fees, if applicable, are confirmed with your order.</p>
+    </div>
+  </aside>
+
+  <section class="checkout-modal" id="checkout-modal" aria-hidden="true" aria-labelledby="checkout-title">
+    <div class="modal-card">
+      <div class="drawer-head"><div><p class="eyebrow">LAWA / ORDER</p><h2 id="checkout-title">CHECKOUT</h2></div><button id="close-checkout" aria-label="Close checkout">×</button></div>
+      <form id="checkout-form">
+        <label>FULL NAME<input name="name" autocomplete="name" required placeholder="Your name"></label>
+        <label>PHONE NUMBER<input name="phone" autocomplete="tel" inputmode="tel" required placeholder="01xxxxxxxxx"></label>
+        <label>GOVERNORATE / CITY<input name="city" autocomplete="address-level2" required placeholder="City"></label>
+        <label>FULL ADDRESS<textarea name="address" autocomplete="street-address" required rows="3" placeholder="Street, building, floor, apartment"></textarea></label>
+        <label>NOTES (OPTIONAL)<textarea name="notes" rows="2" placeholder="Any delivery notes"></textarea></label>
+        <button class="checkout-button" type="submit">SEND ORDER VIA WHATSAPP</button>
+        <p class="fine-print">Your order is saved securely. WhatsApp opens with the order details for you to send.</p>
+      </form>
+    </div>
+  </section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
