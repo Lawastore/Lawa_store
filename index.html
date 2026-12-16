@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,46 +9,47 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="announcement">FREE SHIPPING ON ORDERS OVER EGP 2,500</div>
+  <div class="announcement" data-i18n="announcement">FREE SHIPPING ON ORDERS OVER EGP 2,500</div>
   <header class="site-header">
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
-    <nav class="desktop-nav"><a href="#home">HOME</a><a href="#shop">SHOP</a><a href="#collections">COLLECTIONS</a></nav>
+    <nav class="desktop-nav"><a href="#home" data-i18n="home">HOME</a><a href="#shop" data-i18n="shop">SHOP</a><a href="#collections" data-i18n="collections">COLLECTIONS</a></nav>
     <a class="brand" href="#home" aria-label="LAWA home"><img src="assets/lawa-wordmark.jpg" alt="LAWA — Live as we are"></a>
     <div class="header-actions">
-      <a href="#shop" aria-label="Search products" class="header-icon search-icon">⌕</a>
-      <button class="cart-button" id="open-cart" aria-label="Open shopping bag"><span class="bag-icon">♧</span><b id="cart-count">0</b></button>
+      <div class="language-switch" role="group" aria-label="Choose language"><button type="button" class="language-button active" data-lang="en" aria-pressed="true">EN</button><span aria-hidden="true">|</span><button type="button" class="language-button" data-lang="ar" aria-pressed="false">AR</button></div>
+      <a href="#shop" aria-label="Search products" data-i18n-aria="search" class="header-icon search-icon">⌕</a>
+      <button class="cart-button" id="open-cart" aria-label="Open shopping bag" data-i18n-aria="openBag"><span class="bag-icon">♧</span><b id="cart-count">0</b></button>
     </div>
   </header>
-  <nav class="mobile-nav" hidden><a href="#home">HOME</a><a href="#shop">SHOP</a><a href="#collections">COLLECTIONS</a></nav>
+  <nav class="mobile-nav" hidden><a href="#home" data-i18n="home">HOME</a><a href="#shop" data-i18n="shop">SHOP</a><a href="#collections" data-i18n="collections">COLLECTIONS</a></nav>
 
   <main id="home">
     <section class="hero" aria-label="LAWA new collection">
       <img class="hero-art" src="assets/original-set-black.png" alt="LAWA black zip hoodie and sweatpants set">
       <div class="hero-copy">
-        <p class="hero-kicker">LAWA / FIRST DROP</p>
-        <h1>NEW<br>COLLECTION</h1>
-        <p class="hero-season">LIVE AS WE ARE</p>
-        <a class="hero-cta" href="#shop">SHOP NOW <span>→</span></a>
+        <p class="hero-kicker" data-i18n="firstDrop">LAWA / FIRST DROP</p>
+        <h1 data-i18n="newCollection">NEW<br>COLLECTION</h1>
+        <p class="hero-season" data-i18n="tagline">LIVE AS WE ARE</p>
+        <a class="hero-cta" href="#shop"><span data-i18n="shopNow">SHOP NOW</span> <b aria-hidden="true">→</b></a>
       </div>
       <div class="hero-pagination" aria-label="Collection colourways"><span class="active"></span><span></span><span></span></div>
     </section>
 
     <section class="collections" id="collections">
-      <div class="ornament-heading"><span></span><h2>SHOP BY COLLECTION</h2><span></span></div>
+      <div class="ornament-heading"><span></span><h2 data-i18n="shopByCollection">SHOP BY COLLECTION</h2><span></span></div>
       <div class="collection-grid">
         <a class="collection-tile hoodie-tile" href="#shop">
           <img src="assets/original-set-grey.png" alt="LAWA zip hoodie in Metallic Grey">
-          <span class="tile-shade"></span><span class="tile-copy"><strong>HOODIES</strong><small>SHOP NOW <b>→</b></small></span>
+          <span class="tile-shade"></span><span class="tile-copy"><strong data-i18n="hoodies">HOODIES</strong><small><span data-i18n="shopNow">SHOP NOW</span> <b>→</b></small></span>
         </a>
         <a class="collection-tile pants-tile" href="#shop">
           <img src="assets/original-set-light.png" alt="LAWA sweatpants set in Chanel Light">
-          <span class="tile-shade"></span><span class="tile-copy"><strong>SWEATPANTS</strong><small>SHOP NOW <b>→</b></small></span>
+          <span class="tile-shade"></span><span class="tile-copy"><strong data-i18n="sweatpants">SWEATPANTS</strong><small><span data-i18n="shopNow">SHOP NOW</span> <b>→</b></small></span>
         </a>
       </div>
     </section>
 
     <section class="new-arrivals" aria-label="New arrivals">
-      <div class="arrivals-heading"><h2>NEW ARRIVALS</h2><a href="#shop">VIEW ALL <span>→</span></a></div>
+      <div class="arrivals-heading"><h2 data-i18n="newArrivals">NEW ARRIVALS</h2><a href="#shop"><span data-i18n="viewAll">VIEW ALL</span> <b>→</b></a></div>
       <div class="arrival-grid">
         <a class="arrival-card" href="#shop"><img src="assets/original-set-black.png" alt="LAWA Original Set Black"><strong>LAWA ORIGINAL SET — BLACK</strong><span>VIEW SET</span></a>
         <a class="arrival-card" href="#shop"><img src="assets/original-set-grey.png" alt="LAWA Original Set Metallic Grey"><strong>LAWA ORIGINAL SET — METALLIC GREY</strong><span>VIEW SET</span></a>
@@ -57,51 +58,134 @@
     </section>
 
     <section class="shop" id="shop">
-      <div class="shop-intro"><p class="eyebrow">LAWA / DROP 001</p><h2>THE ORIGINAL SET</h2><p>ONE DESIGN. THREE COLOURWAYS.</p></div>
+      <div class="shop-intro"><p class="eyebrow">LAWA / DROP 001</p><h2 data-i18n="originalSet">THE ORIGINAL SET</h2><p data-i18n="threeColours">ONE DESIGN. THREE COLOURWAYS.</p></div>
       <div id="store-products" class="store-products">
         <div class="product-panel">
           <div class="product-gallery"><img id="product-image" src="assets/original-set-black.png" alt="LAWA Original Set in black"></div>
           <div class="product-info">
-            <p class="eyebrow">FIRST DROP — 001</p><h3>THE ORIGINAL SET</h3><p class="price">EGP 1,800</p>
-            <p class="muted">Zip hoodie and wide-leg sweatpants. One original design in three colourways.</p>
-            <div class="option-block"><p class="eyebrow">SELECT COLOUR</p><div class="swatches" role="group" aria-label="Available colours">
+            <p class="eyebrow" data-i18n="firstDrop001">FIRST DROP — 001</p><h3 data-i18n="originalSet">THE ORIGINAL SET</h3><p class="price">EGP 1,800</p>
+            <p class="muted" data-i18n="productDescription">Zip hoodie and wide-leg sweatpants. One original design in three colourways.</p>
+            <div class="option-block"><p class="eyebrow" data-i18n="selectColour">SELECT COLOUR</p><div class="swatches" role="group" aria-label="Available colours">
               <button class="swatch active" data-colour="Black" aria-pressed="true"><i class="black"></i><span>BLACK</span></button>
               <button class="swatch" data-colour="Metallic Grey" aria-pressed="false"><i class="grey"></i><span>METALLIC GREY</span></button>
               <button class="swatch" data-colour="Chanel Light" aria-pressed="false"><i class="light"></i><span>CHANEL LIGHT</span></button>
-            </div><p class="selected-colour">SELECTED: <strong id="selected-colour">BLACK</strong></p></div>
-            <div class="option-block"><p class="eyebrow">SELECT SIZE</p><div class="sizes" role="group" aria-label="Choose size">
+            </div><p class="selected-colour"><span data-i18n="selected">SELECTED:</span> <strong id="selected-colour">BLACK</strong></p></div>
+            <div class="option-block"><p class="eyebrow" data-i18n="selectSize">SELECT SIZE</p><div class="sizes" role="group" aria-label="Choose size">
               <button class="size active" data-size="M" aria-pressed="true">M</button><button class="size" data-size="L" aria-pressed="false">L</button><button class="size" data-size="XL" aria-pressed="false">XL</button><button class="size" data-size="XXL" aria-pressed="false">XXL</button>
             </div></div>
             <div class="buy-row"><div class="quantity"><button id="qty-minus" aria-label="Decrease quantity">−</button><output id="quantity">1</output><button id="qty-plus" aria-label="Increase quantity">+</button></div><button class="add-to-cart" id="add-to-cart">ADD TO BAG — EGP 1,800</button></div>
-            <p class="fine-print">Price is for the complete set: zip hoodie + wide-leg sweatpants.</p>
+            <p class="fine-print" data-i18n="priceNote">Price is for the complete set: zip hoodie + wide-leg sweatpants.</p>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer id="footer"><img src="assets/lawa-symbol.jpg" alt="LAWA symbol"><span>© <span id="year"></span> LAWA</span><span>LIVE AS WE ARE</span><a href="admin.html">STORE ADMIN</a><a href="#home">BACK TO TOP ↑</a></footer>
+  <footer id="footer"><img src="assets/lawa-symbol.jpg" alt="LAWA symbol"><span>© <span id="year"></span> LAWA</span><span data-i18n="tagline">LIVE AS WE ARE</span><a href="admin.html">STORE ADMIN</a><a href="#home" data-i18n="backToTop">BACK TO TOP ↑</a></footer>
 
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
   <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag" aria-hidden="true">
-    <div class="drawer-head"><div><p class="eyebrow">LAWA / BAG</p><h2>YOUR BAG</h2></div><button id="close-cart" aria-label="Close bag">×</button></div>
-    <div id="cart-items" class="cart-items"><p class="empty-cart">Your bag is empty.</p></div>
-    <div class="drawer-footer"><div class="subtotal"><span>SUBTOTAL</span><strong id="subtotal">EGP 0</strong></div><button class="checkout-button" id="checkout-button" disabled>CONTINUE TO CHECKOUT</button><p class="fine-print">Delivery fees, if applicable, are confirmed with your order.</p></div>
+    <div class="drawer-head"><div><p class="eyebrow">LAWA / BAG</p><h2 data-i18n="yourBag">YOUR BAG</h2></div><button id="close-cart" aria-label="Close bag">×</button></div>
+    <div id="cart-items" class="cart-items"><p class="empty-cart" data-i18n="emptyCart">Your bag is empty.</p></div>
+    <div class="drawer-footer"><div class="subtotal"><span data-i18n="subtotal">SUBTOTAL</span><strong id="subtotal">EGP 0</strong></div><button class="checkout-button" id="checkout-button" disabled data-i18n="continueCheckout">CONTINUE TO CHECKOUT</button><p class="fine-print" data-i18n="deliveryFees">Delivery fees, if applicable, are confirmed with your order.</p></div>
   </aside>
 
   <section class="checkout-modal" id="checkout-modal" aria-hidden="true" aria-labelledby="checkout-title">
-    <div class="modal-card"><div class="drawer-head"><div><p class="eyebrow">LAWA / ORDER</p><h2 id="checkout-title">CHECKOUT</h2></div><button id="close-checkout" aria-label="Close checkout">×</button></div>
+    <div class="modal-card"><div class="drawer-head"><div><p class="eyebrow">LAWA / ORDER</p><h2 id="checkout-title" data-i18n="checkout">CHECKOUT</h2></div><button id="close-checkout" aria-label="Close checkout">×</button></div>
       <form id="checkout-form">
-        <label>FULL NAME<input name="name" autocomplete="name" required placeholder="Your name"></label>
-        <label>PHONE NUMBER<input name="phone" autocomplete="tel" inputmode="tel" required placeholder="01xxxxxxxxx"></label>
-        <label>GOVERNORATE / CITY<input name="city" autocomplete="address-level2" required placeholder="City"></label>
-        <label>FULL ADDRESS<textarea name="address" autocomplete="street-address" required rows="3" placeholder="Street, building, floor, apartment"></textarea></label>
-        <label>NOTES (OPTIONAL)<textarea name="notes" rows="2" placeholder="Any delivery notes"></textarea></label>
-        <button class="checkout-button" type="submit">SEND ORDER VIA WHATSAPP</button><p class="fine-print">Your order is saved securely. WhatsApp opens with the order details for you to send.</p>
+        <label><span data-i18n="fullName">FULL NAME</span><input name="name" autocomplete="name" required placeholder="Your name" data-i18n-placeholder="yourName"></label>
+        <label><span data-i18n="phoneNumber">PHONE NUMBER</span><input name="phone" autocomplete="tel" inputmode="tel" required placeholder="01xxxxxxxxx"></label>
+        <label><span data-i18n="cityLabel">GOVERNORATE / CITY</span><input name="city" autocomplete="address-level2" required placeholder="City" data-i18n-placeholder="cityPlaceholder"></label>
+        <label><span data-i18n="fullAddress">FULL ADDRESS</span><textarea name="address" autocomplete="street-address" required rows="3" placeholder="Street, building, floor, apartment" data-i18n-placeholder="addressPlaceholder"></textarea></label>
+        <label><span data-i18n="notesOptional">NOTES (OPTIONAL)</span><textarea name="notes" rows="2" placeholder="Any delivery notes" data-i18n-placeholder="notesPlaceholder"></textarea></label>
+        <button class="checkout-button" type="submit" data-i18n="sendOrder">SEND ORDER VIA WHATSAPP</button><p class="fine-print" data-i18n="orderNote">Your order is saved securely. WhatsApp opens with the order details for you to send.</p>
       </form>
     </div>
   </section>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="script.js"></script><script>
+(() => {
+  const translations = {
+    announcement: { en: 'FREE SHIPPING ON ORDERS OVER EGP 2,500', ar: 'شحن مجاني للطلبات فوق ٢٬٥٠٠ جنيه' },
+    home:{en:'HOME',ar:'الرئيسية'}, shop:{en:'SHOP',ar:'تسوق'}, collections:{en:'COLLECTIONS',ar:'المجموعات'},
+    firstDrop:{en:'LAWA / FIRST DROP',ar:'LAWA / الإصدار الأول'}, newCollection:{en:'NEW\nCOLLECTION',ar:'المجموعة\nالجديدة'}, tagline:{en:'LIVE AS WE ARE',ar:'عِش كما أنت'},
+    shopNow:{en:'SHOP NOW',ar:'تسوق الآن'}, shopByCollection:{en:'SHOP BY COLLECTION',ar:'تسوق حسب المجموعة'}, hoodies:{en:'HOODIES',ar:'هوديز'}, sweatpants:{en:'SWEATPANTS',ar:'بناطيل رياضية'},
+    newArrivals:{en:'NEW ARRIVALS',ar:'وصل حديثًا'}, viewAll:{en:'VIEW ALL',ar:'عرض الكل'}, originalSet:{en:'THE ORIGINAL SET',ar:'المجموعة الأصلية'}, threeColours:{en:'ONE DESIGN. THREE COLOURWAYS.',ar:'تصميم واحد. ثلاثة ألوان.'},
+    firstDrop001:{en:'FIRST DROP — 001',ar:'الإصدار الأول — ٠٠١'}, productDescription:{en:'Zip hoodie and wide-leg sweatpants. One original design in three colourways.',ar:'هودي بسحّاب وبنطال رياضي واسع. تصميم أصلي واحد بثلاثة ألوان.'},
+    selectColour:{en:'SELECT COLOUR',ar:'اختر اللون'}, selected:{en:'SELECTED:',ar:'اللون المختار:'}, selectSize:{en:'SELECT SIZE',ar:'اختر المقاس'}, priceNote:{en:'Price is for the complete set: zip hoodie + wide-leg sweatpants.',ar:'السعر للمجموعة كاملة: هودي بسحّاب + بنطال رياضي واسع.'},
+    backToTop:{en:'BACK TO TOP ↑',ar:'العودة للأعلى ↑'}, yourBag:{en:'YOUR BAG',ar:'سلة مشترياتك'}, emptyCart:{en:'Your bag is empty.',ar:'سلة المشتريات فارغة.'}, subtotal:{en:'SUBTOTAL',ar:'الإجمالي الفرعي'}, continueCheckout:{en:'CONTINUE TO CHECKOUT',ar:'متابعة لإتمام الطلب'}, deliveryFees:{en:'Delivery fees, if applicable, are confirmed with your order.',ar:'سيتم تأكيد رسوم التوصيل، إن وُجدت، مع طلبك.'},
+    checkout:{en:'CHECKOUT',ar:'إتمام الطلب'}, fullName:{en:'FULL NAME',ar:'الاسم بالكامل'}, yourName:{en:'Your name',ar:'اسمك'}, phoneNumber:{en:'PHONE NUMBER',ar:'رقم الهاتف'}, cityLabel:{en:'GOVERNORATE / CITY',ar:'المحافظة / المدينة'}, cityPlaceholder:{en:'City',ar:'المدينة'}, fullAddress:{en:'FULL ADDRESS',ar:'العنوان بالتفصيل'}, addressPlaceholder:{en:'Street, building, floor, apartment',ar:'الشارع، المبنى، الدور، الشقة'}, notesOptional:{en:'NOTES (OPTIONAL)',ar:'ملاحظات (اختياري)'}, notesPlaceholder:{en:'Any delivery notes',ar:'أي ملاحظات للتوصيل'}, sendOrder:{en:'SEND ORDER VIA WHATSAPP',ar:'إرسال الطلب عبر واتساب'}, orderNote:{en:'Your order is saved securely. WhatsApp opens with the order details for you to send.',ar:'يُحفظ طلبك بأمان. سيفتح واتساب بتفاصيل الطلب لتأكيد الإرسال.'},
+    search:{en:'Search products',ar:'ابحث عن المنتجات'}, openBag:{en:'Open shopping bag',ar:'افتح سلة المشتريات'}
+  };
+  const textMap = new Map();
+  Object.entries(translations).forEach(([key, pair]) => { textMap.set(pair.en, pair); textMap.set(pair.ar, pair); });
+  const extra = {
+    'BLACK':'أسود','METALLIC GREY':'رمادي معدني','CHANEL LIGHT':'شانيل فاتح',
+    'SELECTED:':'اللون المختار:','REMOVE':'إزالة','Your bag is empty.':'سلة المشتريات فارغة.',
+    'Select colour':'اختر اللون','Select size':'اختر المقاس','Add to bag':'أضف إلى السلة'
+  };
+  const extraBack = Object.fromEntries(Object.entries(extra).map(([a,b])=>[b,a]));
+  function translateTextNode(node, lang) {
+    const raw = node.nodeValue;
+    const trimmed = raw.trim();
+    if (!trimmed) return;
+    const pair = textMap.get(trimmed);
+    let value = pair ? pair[lang] : (lang === 'ar' ? extra[trimmed] : extraBack[trimmed]);
+    if (!value || value === trimmed) return;
+    node.nodeValue = raw.replace(trimmed, value);
+  }
+  function apply(lang) {
+    const isAr = lang === 'ar';
+    document.documentElement.lang = lang;
+    document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+    document.body.classList.toggle('lang-ar', isAr);
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (translations[key]) el.textContent = translations[key][lang];
+    });
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+      const key = el.getAttribute('data-i18n-placeholder');
+      if (translations[key]) el.placeholder = translations[key][lang];
+    });
+    document.querySelectorAll('[data-i18n-aria]').forEach(el => {
+      const key = el.getAttribute('data-i18n-aria');
+      if (translations[key]) el.setAttribute('aria-label', translations[key][lang]);
+    });
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    let node;
+    while ((node = walker.nextNode())) {
+      if (node.parentElement && node.parentElement.closest('[data-i18n],script,style')) continue;
+      translateTextNode(node, lang);
+    }
+    document.querySelectorAll('.language-button').forEach(btn => {
+      const active = btn.dataset.lang === lang;
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
+    try { localStorage.setItem('lawa-language', lang); } catch (_) {}
+  }
+  document.addEventListener('click', event => {
+    const button = event.target.closest('.language-button');
+    if (button) apply(button.dataset.lang);
+  });
+  const initial = (() => { try { return localStorage.getItem('lawa-language') === 'ar' ? 'ar' : 'en'; } catch (_) { return 'en'; } })();
+  apply(initial);
+  const observer = new MutationObserver(records => {
+    const lang = document.documentElement.lang || 'en';
+    for (const record of records) {
+      if (record.type === 'characterData') translateTextNode(record.target, lang);
+      record.addedNodes && record.addedNodes.forEach(node => {
+        if (node.nodeType === Node.TEXT_NODE) translateTextNode(node, lang);
+        else if (node.nodeType === Node.ELEMENT_NODE) {
+          const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT);
+          let textNode; while ((textNode = walker.nextNode())) translateTextNode(textNode, lang);
+        }
+      });
+    }
+  });
+  observer.observe(document.body, {subtree:true, childList:true, characterData:true});
+})();
+
+</script>
 </body>
 </html>
